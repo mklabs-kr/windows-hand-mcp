@@ -1,0 +1,7 @@
+windows-hand-mcp
+Copyright 2026 MKLABS
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This repository carries no third-party code or model. It uses what Windows itself provides (Windows PowerShell,
+UI Automation, Microsoft Active Accessibility) and, for workbooks, the Excel that is installed on the computer.

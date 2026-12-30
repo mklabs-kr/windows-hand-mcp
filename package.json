@@ -1,0 +1,14 @@
+{
+  "name": "windows-hand-mcp",
+  "version": "0.0.1",
+  "description": "A hand for Windows programs, mountable on any agent that speaks MCP. From Woorung.",
+  "license": "Apache-2.0",
+  "author": "MKLABS",
+  "repository": { "type": "git", "url": "git+https://github.com/mklabs-kr/windows-hand-mcp.git" },
+  "homepage": "https://github.com/mklabs-kr/windows-hand-mcp#readme",
+  "os": ["win32"],
+  "engines": { "node": ">=18" },
+  "bin": { "windows-hand-mcp": "mount/hand-mcp.js" },
+  "scripts": { "test": "node test/check.js" },
+  "files": ["mount", "src", "test", "docs", "README.md", "README.ko.md", "LICENSE", "NOTICE", "CHANGELOG.md"]
+}
