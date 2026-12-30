@@ -21,7 +21,7 @@ Ten everyday jobs (Notepad, Calculator, Excel, File Explorer, Paint), asked in E
 
 About 2.2 times as fast, with under a third of the tool calls and under 40% of the tokens.
 
-In an earlier session the same morning one job of the hand's 55 came out wrong: the agent told its user that a workbook was saved without having sent the save step. The server now tells the agent when a task is over, and the table is of the server as it is here.
+In an earlier session the same morning one of the hand's 40 jobs came out wrong: the agent told its user that a workbook was saved without having sent the save step. The server now tells the agent when a task is over. After that change 50 of 50 were right, and the table is of the server as it is here.
 
 Asked in Korean the evening before, with the hand speaking Korean: 150 s and 145 s against 304 s and 308 s, both 20 of 20.
 
